@@ -46,3 +46,4 @@ If you are modifying anything SNARK-related, you may be interested in rebuilding
 ## Thegraph
 
 To run a local copy of thegraph make sure docker is installed and running, `yarn workspace eth start --subgraph df` OR if you already have your contracts deployed and running run `yarn workspace eth hardhat:dev subgraph:deploy --name df` and find your local hosted explorer at `http://localhost:8000/subgraphs/name/df`
+<br>## Welcome to Dark Forest Strategy<br>Dark Forest's zero-knowledge game Hidden Moves - New contributor, start your first move with the Planet tutorial. Tip: Use ZK proofs for privacy! <br>
